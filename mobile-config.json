@@ -4,11 +4,16 @@
     "ios": "1.0.0",
     "android": "1.0.0"
   },
+  "minRequiredNativeRevision": {
+    "ios": 0,
+    "android": 0
+  },
   "storeUrls": {
     "ios": "https://linkbunker.com/ios",
     "android": "https://linkbunker.com/android"
   },
+  "legacyIosUpdate": "testflight",
   "stage": "stage1",
-  "overrides": "",
-  "updatedAt": "2026-10-20T00:14:32.514Z"
+  "overrides": "!cards.stickers,!privacy.peopleAndAccess,!privacy.accessLog,!auth.facebook",
+  "updatedAt": "2026-12-06T09:04:27.782Z"
 }
